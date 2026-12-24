@@ -4,7 +4,7 @@
   <br/>
 
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=750&lines=Hello+World%2C+I'm+Ayush+Srivastava!;B.Tech+CSE+(AI+%26+ML)+Student;Exploring+AI%2FML+and+Full-Stack+Development;Learn+%E2%80%A2+Build+%E2%80%A2+Innovate" alt="Typing introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=750&lines=Hello+World%2C+I'm+Abhinav+Dixit!;B.Tech+CSE+(AI+%26+ML)+Student;Exploring+AI%2FML+and+Full-Stack+Development;Learn+%E2%80%A2+Build+%E2%80%A2+Innovate" alt="Typing introduction" />
   </a>
 </div>
 <br>
