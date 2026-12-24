@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./profile-banner.svg" width="100%" alt="Ayush Srivastava — AI/ML Developer" />
+  <img src="./profile-banner.svg" width="100%" alt="Abhinav Dixit — Data Analyst" />
 
   <br/>
 
@@ -16,7 +16,7 @@
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Ayush Srivastava**, a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning, pursuing my B.Tech from **2023–2027**.
+Hi! I'm **Abhinav Dixit**, a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning, pursuing my B.Tech from **2023–2027**.
 
 I enjoy developing practical software, exploring AI/ML techniques, and building applications that solve real-world problems.
 
@@ -33,29 +33,14 @@ I enjoy developing practical software, exploring AI/ML techniques, and building 
 ┌─────────────────────────────────────────┐
 │     Ayush Srivastava  •  DEV            │
 ├─────────────────────────────────────────┤
-│  Role    : Frontend Developer           │
-│  Focus   : Web Apps & UI/UX             │
+│  Role    : Data Engineer                │
+│  Focus   : Data Analyst                 │
 │  Status  : Open to Opportunities        |
 │  Passion : Code · Design · Ship         │
 └─────────────────────────────────────────┘
 ```
 
 ## 💼 Experience
-
-### 🚀 Full Stack Engineer Intern
-**TRENDTIDE CONNECT PRIVATE LIMITED** · Internship  
-📅 June 2026 – Present  
-📍 Surat, Gujarat, India · On-site
-
-- Working on full-stack development and modern web technologies.
-- Contributing to frontend and backend application development.
-- Developing responsive web interfaces and integrating application functionality.
-- Applying software development practices to build and improve web applications.
-
-**Skills:** Full-Stack Development · Web Technologies
-
----
-
 ### 💻 Intern — IBM
 **IBM** · Internship  
 📅 6-Week
@@ -131,44 +116,13 @@ I enjoy developing practical software, exploring AI/ML techniques, and building 
 
 ## 🚀 Featured Projects
 
-### 🛡️ AI-Based Zero-Day Attack Detection
 
-An AI/ML-based cybersecurity research project exploring network anomaly detection and potential unseen attacks.
-
-- **Focus:** Network intrusion detection, anomaly detection, and hybrid machine learning
-- **Datasets:** NSL-KDD and CICIDS2017
-- **Technologies:** Python, scikit-learn, TensorFlow/PyTorch
-
-### 🌱 Carbon Footprint Optimizer
-
-A sustainability platform designed to estimate emissions, analyse resource usage, and provide recommendations to reduce energy consumption.
-
-- **Focus:** Carbon accounting, AI workload tracking, optimization, and reporting
-- **Technologies:** React, TypeScript, Vite, Tailwind CSS
-
-### 📣 Trendtide Connect
-
-An influencer marketing platform concept connecting brands with creators and helping plan campaigns.
-
-- **Focus:** Creator discovery, campaign planning, and budget estimation
-- **Technologies:** Modern web development tools
-
-### 🧼 Home Rituals
-
-An e-commerce website focused on home-cleaning essentials and a user-friendly shopping experience.
-
-- **Focus:** Product presentation, shopping flows, backend integration, and payments
-- **Technologies:** Web development, backend, and database tools
-
-
-
----
 
 ## 📈 Contribution Activity
 
 <div align="center">
   <h3>My GitHub Contribution Calendar</h3>
-  <img src="https://ghchart.rshah.org/a855f7/srivastavaayush084" alt="GitHub contribution calendar for Ayush Srivastava" width="100%"/>
+  <img src="https://ghchart.rshah.org/a855f7/Dixit-0301" alt="GitHub contribution calendar for Abhinav Dixit" width="100%"/>
 </div>
 
 ## 🌟 Thought of the Day
@@ -182,13 +136,13 @@ An e-commerce website focused on home-cleaning essentials and a user-friendly sh
 ## 🤝 Connect With Me
 
 <div align="center">
-  <a href="https://github.com/srivastavaayush084">
+  <a href="https://github.com/Dixit-0301">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://www.linkedin.com/in/ayush-21-srivastava/">
+  <a href="https://www.linkedin.com/in/abhinav-dixit-7154173b8?utm_source=share_via&utm_content=profile&utm_medium=member_androids">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:srivastavaayush084@gmail.com">
+  <a href="mailto:abhinavdixit221@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </div>
