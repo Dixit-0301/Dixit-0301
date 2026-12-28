@@ -31,7 +31,7 @@ I enjoy developing practical software, exploring AI/ML techniques, and building 
 
 ```yaml
 ┌─────────────────────────────────────────┐
-│     Abhinav Dixit  •  DEV            │
+│     Abhinav Dixit    •   DEV            │
 ├─────────────────────────────────────────┤
 │  Role    : Data Engineer                │
 │  Focus   : Data Analyst                 │
